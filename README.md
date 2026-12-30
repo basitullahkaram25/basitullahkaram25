@@ -1,4 +1,4 @@
-PREVIEW
+## Hi there 👋
 
 💫 About Me:
 🔭 I’m currently working on learning C++ and building small practice programs
@@ -18,7 +18,7 @@ C++
 
 
 
-## Hi there 👋
+
 
 <!--
 **basitullahkaram25/basitullahkaram25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
