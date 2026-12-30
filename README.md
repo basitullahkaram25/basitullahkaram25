@@ -10,7 +10,6 @@ PREVIEW
 💻 Tech Stack:
 C++
 
-📊 GitHub Stats:
 
 
 
